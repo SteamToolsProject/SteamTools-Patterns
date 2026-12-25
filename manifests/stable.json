@@ -3,15 +3,15 @@
   "components": {
     "steamclient": {
       "dll": "steamclient64.dll",
-      "pattern": "steamclient/669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b.toml",
-      "sha256": "669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b"
+      "pattern": "steamclient/86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1.toml",
+      "sha256": "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1"
     },
     "steamui": {
       "dll": "steamui.dll",
-      "pattern": "steamui/2dfb0a5d50dd90667549cc7d413c7bfb0794c9af4ebaf08bf1cf7d938a11ea93.toml",
-      "sha256": "2dfb0a5d50dd90667549cc7d413c7bfb0794c9af4ebaf08bf1cf7d938a11ea93"
+      "pattern": "steamui/8f56c8bc2de00ebc5768a3eedc3220a762f80a492d27a485f58e1379fb3c9145.toml",
+      "sha256": "8f56c8bc2de00ebc5768a3eedc3220a762f80a492d27a485f58e1379fb3c9145"
     }
   },
   "schema": 1,
-  "steam_build": "1794536281"
+  "steam_build": "1797911173"
 }
